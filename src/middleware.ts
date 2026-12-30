@@ -110,6 +110,11 @@ export async function middleware(request: NextRequest) {
     '/portal',
     '/reports',
     '/team',
+    '/escritorio',
+    '/propostas',
+    '/suporte',
+    '/assinatura',
+    '/platform',
   ]
   if (!user && protectedPaths.some(path => request.nextUrl.pathname.startsWith(path))) {
     const url = request.nextUrl.clone()

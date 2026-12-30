@@ -14,12 +14,14 @@ import {
   Briefcase,
   CalendarDays,
   Clock,
+  CreditCard,
   Crown,
   FileSignature,
   FileText,
   FolderKanban,
   GitBranch,
   Globe,
+  Headphones,
   Inbox as InboxIcon,
   Landmark,
   LayoutDashboard,
@@ -30,6 +32,7 @@ import {
   Settings,
   Shield,
   ShieldAlert,
+  Sparkles,
   User,
   UserCheck,
   UserCog,
@@ -94,9 +97,11 @@ interface NavItem {
 }
 
 const legalCoreNavItems: NavItem[] = [
+  { href: '/escritorio', labelPt: 'Escritório 360º', icon: Sparkles },
   { href: '/dashboard', labelKey: 'dashboard', icon: LayoutDashboard },
   { href: '/inbox', labelKey: 'inbox', icon: MessageSquare },
   { href: '/funil', labelPt: 'Funil Jurídico', icon: FolderKanban },
+  { href: '/propostas', labelPt: 'Propostas', icon: FileSignature },
   { href: '/clients', labelPt: 'Clientes e Partes', icon: UserCheck },
   { href: '/conflicts', labelPt: 'Conflitos', icon: ShieldAlert },
   { href: '/matters', labelPt: 'Pastas Jurídicas', icon: Briefcase },
@@ -112,8 +117,10 @@ const legalCoreNavItems: NavItem[] = [
   },
   { href: '/finance', labelPt: 'Financeiro', icon: Wallet },
   { href: '/portal', labelPt: 'Portal do Cliente', icon: Globe },
+  { href: '/suporte', labelPt: 'Suporte ao Cliente', icon: Headphones },
   { href: '/reports', labelPt: 'Relatórios e LGPD', icon: BarChart3 },
   { href: '/team', labelPt: 'Equipe e Unidades', icon: UsersRound },
+  { href: '/assinatura', labelPt: 'Assinatura SaaS', icon: CreditCard },
 ];
 
 const waChannelNavItems: NavItem[] = [
@@ -132,6 +139,11 @@ const bottomNavItems = [
 ];
 
 const platformNavItems: NavItem[] = [
+  {
+    href: '/platform',
+    labelPt: 'Console SaaS & Gateways',
+    icon: Crown,
+  },
   {
     href: '/dashboard',
     labelPt: 'Visão geral da plataforma',
